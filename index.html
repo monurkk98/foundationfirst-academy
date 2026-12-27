@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foundation First | Math, Science &amp; Logical Reasoning (Classes 5–10)</title>
+  <meta name="description" content="Foundation First is an online coaching platform for Classes 5 to 10 specializing in Mathematics, Science, and Logical Reasoning." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- 1. Sticky Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">F</div>
+        <div>
+          <span class="font-extrabold text-lg tracking-tight text-slate-900">Foundation First</span>
+          <span class="hidden sm:block text-[11px] font-medium text-indigo-600 -mt-1">Classes 5 to 10</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#subjects" class="hover:text-indigo-600 transition">Subjects</a>
+        <a href="#curriculum" class="hover:text-indigo-600 transition">Curriculum</a>
+        <a href="#features" class="hover:text-indigo-600 transition">Why Us</a>
+        <a href="#pricing" class="hover:text-indigo-600 transition">Fees</a>
+        <a href="#faq" class="hover:text-indigo-600 transition">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="openDemoModal()" class="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-sm transition">
+          Book Free Demo
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-indigo-50/70 to-white pt-16 pb-20 lg:pt-24 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-xs font-semibold mb-6">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>Admissions Open for Classes 5 to 10</span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.12]">
+            Build Strong Concepts in <span class="text-indigo-600">Math, Science &amp; Logic</span>
+          </h1>
+          <p class="mt-5 text-lg text-slate-600 max-w-2xl leading-relaxed">
+            <strong>Foundation First</strong> helps students in Classes 5 to 10 move beyond rote memorization. With structured live classes, visual explanations, and step-by-step problem solving, students gain confidence for school exams, Olympiads, and future competitive tests.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <button onclick="openDemoModal()" class="inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3.5 rounded-xl shadow-md transition">
+              <span>Book a Free Demo Class</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+            <a href="#curriculum" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 font-semibold px-6 py-3.5 rounded-xl transition">
+              Explore Class 5–10 Syllabus
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-4 max-w-lg pt-6 border-t border-slate-200">
+            <div>
+              <div class="text-2xl font-extrabold text-slate-900">5–10</div>
+              <div class="text-xs text-slate-500 font-medium">Classes Covered</div>
+            </div>
+            <div>
+              <div class="text-2xl font-extrabold text-slate-900">3 Core</div>
+              <div class="text-xs text-slate-500 font-medium">Math, Science, Logic</div>
+            </div>
+            <div>
+              <div class="text-2xl font-extrabold text-slate-900">15 Max</div>
+              <div class="text-xs text-slate-500 font-medium">Students per Batch</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-xl p-6 sm:p-8">
+            <h2 class="text-lg font-bold text-slate-900 mb-1">Core Learning Pillars</h2>
+            <p class="text-sm text-slate-500 mb-6">Every grade from 5 to 10 builds step-by-step across three pillars.</p>
+            <div class="space-y-4">
+              <div class="flex gap-4 p-4 rounded-xl bg-blue-50/70 border border-blue-100">
+                <div class="w-10 h-10 shrink-0 rounded-lg bg-blue-600 text-white flex items-center justify-center">
+                  <i data-lucide="calculator" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Mathematics</h3>
+                  <p class="text-xs text-slate-600 mt-0.5">Number sense, algebra, geometry, proofs, and real-world word problems taught visually.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 p-4 rounded-xl bg-emerald-50/70 border border-emerald-100">
+                <div class="w-10 h-10 shrink-0 rounded-lg bg-emerald-600 text-white flex items-center justify-center">
+                  <i data-lucide="flask-conical" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Science</h3>
+                  <p class="text-xs text-slate-600 mt-0.5">Physics, Chemistry, and Biology explained through everyday examples and diagrams.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 p-4 rounded-xl bg-amber-50/70 border border-amber-100">
+                <div class="w-10 h-10 shrink-0 rounded-lg bg-amber-500 text-white flex items-center justify-center">
+                  <i data-lucide="brain" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">Logical Reasoning</h3>
+                  <p class="text-xs text-slate-600 mt-0.5">Patterns, sequences, puzzles, coding-decoding, and analytical thinking for Olympiads.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Subjects Highlight Section -->
+  <section id="subjects" class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl font-extrabold text-slate-900">Why These Three Subjects Together?</h2>
+        <p class="mt-3 text-slate-600">When Mathematics, Science, and Logical Reasoning are taught side by side, students learn how to think—not just what to memorize.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-4">
+            <i data-lucide="sigma" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Mathematics Mastery</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Clear step-by-step derivations, formula understanding, and regular practice worksheets aligned with NCERT, CBSE, and ICSE expectations.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <i data-lucide="atom" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Conceptual Science</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Visual lessons covering force, motion, atoms, chemical reactions, and life processes so students can easily answer application-based questions.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/50">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+            <i data-lucide="puzzle" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Logical Reasoning</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Dedicated weekly sessions on number series, spatial reasoning, syllogisms, and algorithmic thinking to sharpen speed and accuracy.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Interactive Grade Selector & Curriculum -->
+  <section id="curriculum" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="text-3xl font-extrabold text-slate-900">Class-Wise Curriculum (5 to 10)</h2>
+        <p class="mt-3 text-slate-600">Select a class below to view key focus areas in Math, Science, and Logical Reasoning.</p>
+      </div>
+
+      <!-- Grade Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 mb-10" id="grade-tabs">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Grade Content Cards -->
+      <div id="curriculum-grid" class="grid md:grid-cols-3 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Features Grid -->
+  <section id="features" class="py-20 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl font-extrabold text-slate-900">Designed for Parents &amp; Students</h2>
+        <p class="mt-3 text-slate-600">Everything you need for steady progress, clear communication, and zero last-minute exam stress.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl border border-slate-200">
+          <i data-lucide="users" class="w-6 h-6 text-indigo-600 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Small Live Batches</h3>
+          <p class="text-sm text-slate-600 mt-1">Limited batch sizes ensure every student gets personal attention and feels comfortable asking doubts.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-slate-200">
+          <i data-lucide="file-text" class="w-6 h-6 text-indigo-600 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Step-by-Step Practice Notes</h3>
+          <p class="text-sm text-slate-600 mt-1">Structured worksheets, solved examples, and visual diagrams provided after every chapter.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-slate-200">
+          <i data-lucide="bar-chart-3" class="w-6 h-6 text-indigo-600 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Parent Progress Updates</h3>
+          <p class="text-sm text-slate-600 mt-1">Regular quiz scores, attendance tracking, and clear feedback on areas that need extra practice.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-slate-200">
+          <i data-lucide="help-circle" class="w-6 h-6 text-indigo-600 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Dedicated Doubt Clearing</h3>
+          <p class="text-sm text-slate-600 mt-1">Special weekly sessions to revisit tricky homework problems and school test questions.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-slate-200">
+          <i data-lucide="trophy" class="w-6 h-6 text-indigo-600 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Olympiad Readiness</h3>
+          <p class="text-sm text-slate-600 mt-1">Logical reasoning drills naturally prepare students for SOF IMO, NSO, and school-level competitions.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-slate-200">
+          <i data-lucide="laptop" class="w-6 h-6 text-indigo-600 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Learn From Home</h3>
+          <p class="text-sm text-slate-600 mt-1">Live interactive online classes save daily commute time while keeping students engaged and disciplined.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Pricing Section -->
+  <section id="pricing" class="py-20 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <h2 class="text-3xl font-extrabold text-slate-900">Simple, Transparent Plans</h2>
+        <p class="mt-3 text-slate-600">Flexible fee options covering Mathematics, Science, and Logical Reasoning.</p>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 mb-12">
+        <span class="text-sm font-medium text-slate-700" id="billing-monthly-label">Monthly</span>
+        <button onclick="toggleBilling()" id="billing-toggle" class="relative w-12 h-6 bg-indigo-600 rounded-full transition" aria-label="Toggle annual billing">
+          <span id="billing-dot" class="absolute top-1 left-1 w-4 h-4 bg-white rounded-full transition-transform"></span>
+        </button>
+        <span class="text-sm font-medium text-slate-500" id="billing-annual-label">Annual <span class="text-xs font-semibold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full ml-1">Save 20%</span></span>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <!-- Plan 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-7 flex flex-col">
+          <h3 class="text-lg font-bold text-slate-900">Single Subject</h3>
+          <p class="text-sm text-slate-500 mt-1">Choose Math, Science, or Logic</p>
+          <div class="mt-5 mb-6">
+            <span class="text-3xl font-extrabold text-slate-900" data-monthly="₹1,200" data-annual="₹960">₹1,200</span>
+            <span class="text-sm text-slate-500">/ month</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-600 mb-8 flex-1">
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> 3 Live Classes / Week</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Chapter Notes &amp; Worksheets</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Monthly Chapter Quiz</li>
+          </ul>
+          <button onclick="openDemoModal('Single Subject')" class="w-full py-2.5 rounded-xl border border-indigo-600 text-indigo-600 font-semibold hover:bg-indigo-50 transition">Book Free Demo</button>
+        </div>
+
+        <!-- Plan 2 (Popular) -->
+        <div class="bg-white rounded-2xl border-2 border-indigo-600 p-7 shadow-lg flex flex-col relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+          <h3 class="text-lg font-bold text-slate-900">All-3 Foundation Pack</h3>
+          <p class="text-sm text-slate-500 mt-1">Math + Science + Logical Reasoning</p>
+          <div class="mt-5 mb-6">
+            <span class="text-3xl font-extrabold text-slate-900" data-monthly="₹2,800" data-annual="₹2,240">₹2,800</span>
+            <span class="text-sm text-slate-500">/ month</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-600 mb-8 flex-1">
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> 6 Live Classes / Week</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> All Study Notes &amp; Diagrams</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Weekly Quizzes &amp; Parent Reports</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Olympiad Practice Sets</li>
+          </ul>
+          <button onclick="openDemoModal('All-3 Foundation Pack')" class="w-full py-2.5 rounded-xl bg-indigo-600 text-white font-semibold hover:bg-indigo-700 transition">Book Free Demo</button>
+        </div>
+
+        <!-- Plan 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-7 flex flex-col">
+          <h3 class="text-lg font-bold text-slate-900">1-on-1 Personal Coaching</h3>
+          <p class="text-sm text-slate-500 mt-1">Custom pace &amp; flexible schedule</p>
+          <div class="mt-5 mb-6">
+            <span class="text-3xl font-extrabold text-slate-900" data-monthly="₹5,500" data-annual="₹4,400">₹5,500</span>
+            <span class="text-sm text-slate-500">/ month</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-600 mb-8 flex-1">
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Dedicated 1-on-1 Live Mentor</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Custom Math, Science &amp; Logic Plan</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> School Exam &amp; Homework Support</li>
+            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> Bi-Weekly Parent Call</li>
+          </ul>
+          <button onclick="openDemoModal('1-on-1 Personal Coaching')" class="w-full py-2.5 rounded-xl border border-indigo-600 text-indigo-600 font-semibold hover:bg-indigo-50 transition">Book Free Demo</button>
+        </div>
+      </div>
+      <p class="text-center text-xs text-slate-500 mt-6">Sample fee structure — you can easily edit the exact amounts inside <code>index.html</code>.</p>
+    </div>
+  </section>
+
+  <!-- 7. FAQ Section -->
+  <section id="faq" class="py-20 bg-white border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold text-slate-900 text-center mb-10">Frequently Asked Questions</h2>
+      <div class="space-y-3" id="faq-list">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-indigo-500 text-white flex items-center justify-center font-extrabold">F</div>
+        <div>
+          <span class="font-bold text-white">Foundation First</span>
+          <p class="text-xs text-slate-400">Math, Science &amp; Logical Reasoning • Classes 5 to 10</p>
+        </div>
+      </div>
+      <div class="text-sm text-center sm:text-right">
+        <p>&copy; 2026 Foundation First. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 9. Free Demo Booking Modal -->
+  <div id="demo-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeDemoModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600" aria-label="Close modal">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div id="demo-form-view">
+        <h3 class="text-xl font-extrabold text-slate-900">Book a Free Demo Class</h3>
+        <p class="text-sm text-slate-600 mt-1">Share your details and we will schedule a live session for your child.</p>
+        <form onsubmit="handleDemoSubmit(event)" class="mt-5 space-y-4">
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+          <input type="hidden" name="subject" value="New Foundation First Free Demo Request" />
+          <input type="hidden" name="from_name" value="Foundation First Website" />
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Parent / Student Name</label>
+            <input type="text" name="name" required placeholder="e.g. Rajesh Sharma" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Phone / WhatsApp Number</label>
+            <input type="tel" name="phone" required placeholder="e.g. 9876543210" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Class</label>
+              <select name="class" required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-indigo-500 outline-none">
+                <option value="Class 5">Class 5</option>
+                <option value="Class 6">Class 6</option>
+                <option value="Class 7">Class 7</option>
+                <option value="Class 8">Class 8</option>
+                <option value="Class 9" selected>Class 9</option>
+                <option value="Class 10">Class 10</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Interested In</label>
+              <select id="demo-plan-select" name="plan" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-indigo-500 outline-none">
+                <option value="All-3 Foundation Pack">All 3 Subjects</option>
+                <option value="Single Subject">Single Subject</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Science">Science</option>
+                <option value="Logical Reasoning">Logical Reasoning</option>
+                <option value="1-on-1 Personal Coaching">1-on-1 Personal Coaching</option>
+              </select>
+            </div>
+          </div>
+          <div id="demo-error-msg" class="hidden text-xs text-rose-600 bg-rose-50 border border-rose-200 rounded-lg px-3 py-2"></div>
+          <button type="submit" id="demo-submit-btn" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-xl transition">
+            Confirm Free Demo Request
+          </button>
+        </form>
+      </div>
+
+      <div id="demo-success-view" class="hidden text-center py-6">
+        <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+        </div>
+        <h3 class="text-xl font-bold text-slate-900">Request Received!</h3>
+        <p class="text-sm text-slate-600 mt-2">Thank you for choosing <strong>Foundation First</strong>. Our team will reach out shortly on WhatsApp/phone to confirm your demo class timing.</p>
+        <button onclick="closeDemoModal()" class="mt-6 px-6 py-2.5 rounded-lg bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const curriculumData = {
+      5: {
+        math: ["Large Numbers & Operations", "Fractions & Decimals", "Basic Geometry & Perimeter", "Factors, Multiples & Patterns"],
+        science: ["Human Body & Nutrition", "Plants & Ecosystems", "Force, Work & Energy Basics", "Air, Water & Environment"],
+        logic: ["Number & Shape Patterns", "Mirror & Water Images", "Odd One Out & Classification", "Simple Brain Teasers"]
+      },
+      6: {
+        math: ["Integers & Whole Numbers", "Ratio, Proportion & Algebra Intro", "Basic Geometrical Ideas", "Mensuration & Data Handling"],
+        science: ["Components of Food & Health", "Magnets & Electricity Basics", "Light, Shadows & Reflections", "Motion & Measurement"],
+        logic: ["Number & Alphabet Series", "Coding-Decoding Basics", "Direction Sense Puzzles", "Logical Venn Diagrams"]
+      },
+      7: {
+        math: ["Rational Numbers & Exponents", "Simple Equations & Algebraic Expressions", "Triangles & Congruence", "Percentage, Profit & Loss"],
+        science: ["Heat & Temperature", "Acids, Bases & Salts", "Motion, Time & Speed", "Electric Current & Its Effects"],
+        logic: ["Analogy & Classification", "Blood Relations Basics", "Ranking & Ordering Tests", "Mathematical Operations"]
+      },
+      8: {
+        math: ["Linear Equations in One Variable", "Squares, Cubes & Factorisation", "Understanding Quadrilaterals", "Surface Area, Volume & Graphs"],
+        science: ["Force, Pressure & Friction", "Sound & Light", "Combustion & Chemical Effects", "Cell Structure & Microorganisms"],
+        logic: ["Syllogisms & Deductions", "Missing Number Matrices", "Cubes, Dice & Folding", "Data Interpretation Basics"]
+      },
+      9: {
+        math: ["Number Systems & Polynomials", "Linear Equations in Two Variables", "Quadrilaterals & Triangle Theorems", "Sequences, Logarithms & Proofs"],
+        science: ["Motion, Force & Gravitation", "Work, Energy & Sound", "Atoms, Molecules & Structure", "Tissues & Fundamental Unit of Life"],
+        logic: ["Propositions & Converse Statements", "Intro to Algorithms & Flowcharts", "Complex Seating Arrangements", "Assertion & Reasoning Drills"]
+      },
+      10: {
+        math: ["Quadratic Equations & Arithmetic Progressions", "Trigonometry & Heights/Distances", "Coordinate Geometry & Circles", "Statistics, Probability & Board Prep"],
+        science: ["Light: Reflection & Refraction", "Electricity & Magnetic Effects", "Chemical Reactions, Metals & Carbon", "Life Processes, Heredity & Control"],
+        logic: ["Critical & Analytical Reasoning", "Multi-Step Algorithmic Thinking", "Board HOTS & Case-Study Logic", "NTSE / Olympiad Level Problems"]
+      }
+    };
+
+    const faqItems = [
+      { q: "Which boards does Foundation First support?", a: "Our Math and Science curriculum aligns strongly with NCERT, CBSE, and ICSE concepts, while Logical Reasoning builds universal analytical skills helpful for school exams and Olympiads." },
+      { q: "Can my child join only one subject like Mathematics or Logical Reasoning?", a: "Yes. You can choose a Single Subject plan or enroll in the All-3 Foundation Pack covering Mathematics, Science, and Logical Reasoning together." },
+      { q: "How are doubts cleared after live classes?", a: "Students can ask questions during the live session itself, and we hold dedicated weekly doubt-clearing segments to solve homework and school test questions step by step." },
+      { q: "How do parents track their child's progress?", a: "We share regular chapter quiz scores, attendance updates, and brief feedback highlighting strong topics and areas that need extra revision." }
+    ];
+
+    let activeGrade = 9;
+    let isAnnual = false;
+
+    function renderGradeTabs() {
+      const container = document.getElementById("grade-tabs");
+      container.innerHTML = [5, 6, 7, 8, 9, 10].map(grade => `
+        <button onclick="selectGrade(${grade})" class="px-5 py-2.5 rounded-xl text-sm font-semibold transition ${activeGrade === grade ? 'bg-indigo-600 text-white shadow-sm' : 'bg-white text-slate-700 border border-slate-200 hover:border-indigo-300'}">
+          Class ${grade}
+        </button>
+      `).join("");
+    }
+
+    function renderCurriculum() {
+      const data = curriculumData[activeGrade];
+      const grid = document.getElementById("curriculum-grid");
+      grid.innerHTML = `
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center"><i data-lucide="calculator" class="w-5 h-5"></i></div>
+            <h3 class="font-bold text-slate-900">Class ${activeGrade} Mathematics</h3>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600">
+            ${data.math.map(item => `<li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i><span>${item}</span></li>`).join("")}
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center"><i data-lucide="flask-conical" class="w-5 h-5"></i></div>
+            <h3 class="font-bold text-slate-900">Class ${activeGrade} Science</h3>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600">
+            ${data.science.map(item => `<li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i><span>${item}</span></li>`).join("")}
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center"><i data-lucide="brain" class="w-5 h-5"></i></div>
+            <h3 class="font-bold text-slate-900">Class ${activeGrade} Logical Reasoning</h3>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600">
+            ${data.logic.map(item => `<li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i><span>${item}</span></li>`).join("")}
+          </ul>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    function selectGrade(grade) {
+      activeGrade = grade;
+      renderGradeTabs();
+      renderCurriculum();
+    }
+
+    function toggleBilling() {
+      isAnnual = !isAnnual;
+      const dot = document.getElementById("billing-dot");
+      dot.style.transform = isAnnual ? "translateX(24px)" : "translateX(0)";
+      document.querySelectorAll("[data-monthly]").forEach(el => {
+        el.textContent = isAnnual ? el.dataset.annual : el.dataset.monthly;
+      });
+    }
+
+    function renderFAQ() {
+      const container = document.getElementById("faq-list");
+      container.innerHTML = faqItems.map((item, idx) => `
+        <div class="border border-slate-200 rounded-xl overflow-hidden">
+          <button onclick="toggleFAQ(${idx})" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-slate-900 hover:bg-slate-50 transition">
+            <span>${item.q}</span>
+            <i data-lucide="chevron-down" id="faq-icon-${idx}" class="w-4 h-4 text-slate-500 transition-transform"></i>
+          </button>
+          <div id="faq-ans-${idx}" class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">${item.a}</div>
+        </div>
+      `).join("");
+    }
+
+    function toggleFAQ(idx) {
+      const ans = document.getElementById(`faq-ans-${idx}`);
+      const icon = document.getElementById(`faq-icon-${idx}`);
+      ans.classList.toggle("hidden");
+      icon.style.transform = ans.classList.contains("hidden") ? "rotate(0deg)" : "rotate(180deg)";
+    }
+
+    function openDemoModal(plan) {
+      document.getElementById("demo-form-view").classList.remove("hidden");
+      document.getElementById("demo-success-view").classList.add("hidden");
+      document.getElementById("demo-error-msg").classList.add("hidden");
+      if (plan) {
+        const select = document.getElementById("demo-plan-select");
+        if ([...select.options].some(o => o.value === plan)) select.value = plan;
+      }
+      document.getElementById("demo-modal").classList.remove("hidden");
+    }
+
+    function closeDemoModal() {
+      document.getElementById("demo-modal").classList.add("hidden");
+    }
+
+    async function handleDemoSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const submitBtn = document.getElementById("demo-submit-btn");
+      const errorMsg = document.getElementById("demo-error-msg");
+      const originalText = submitBtn.textContent;
+
+      errorMsg.classList.add("hidden");
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+
+      const formData = new FormData(form);
+
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: formData
+        });
+        const data = await response.json();
+
+        if (data.success) {
+          form.reset();
+          document.getElementById("demo-form-view").classList.add("hidden");
+          document.getElementById("demo-success-view").classList.remove("hidden");
+          lucide.createIcons();
+        } else {
+          errorMsg.textContent = "Something went wrong. Please check your Web3Forms access key and try again.";
+          errorMsg.classList.remove("hidden");
+        }
+      } catch (error) {
+        errorMsg.textContent = "Network error. Please check your connection and try again.";
+        errorMsg.classList.remove("hidden");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      }
+    }
+
+    renderGradeTabs();
+    renderCurriculum();
+    renderFAQ();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
